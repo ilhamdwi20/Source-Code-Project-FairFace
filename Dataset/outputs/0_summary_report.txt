@@ -1,0 +1,44 @@
+================================================================================
+FAIRFACE CNN - COMPREHENSIVE EVALUATION SUMMARY
+================================================================================
+
+Generated: 2026-01-13 14:17:07
+Total Samples: 10,204
+
+================================================================================
+OVERALL PERFORMANCE METRICS
+================================================================================
+
+Race Classification:
+  Accuracy:   15.41%
+  Precision: 0.1469
+  Recall:    0.1541
+  F1-Score:  0.1256
+
+Gender Classification:
+  Accuracy:   51.95%
+  Precision: 0.5247
+  Recall:    0.5195
+  F1-Score:  0.5189
+
+Age Classification:
+  Accuracy:   16.45%
+  Precision: 0.1588
+  Recall:    0.1645
+  F1-Score:  0.1331
+
+================================================================================
+AVERAGE ACCURACY: 27.94%
+================================================================================
+
+Generated Files:
+  1. Data Distribution (1_data_distribution.png)
+  2. Sample Images (2_sample_images.png)
+  3. Training History (3_training_history.png)
+  4. Confusion Matrices (4_confusion_matrices.png)
+  5. Sample Predictions (5_sample_predictions.png)
+  6. Performance Metrics (6_performance_metrics.png)
+  7. Classification Reports (7_classification_reports.txt)
+  8. Predictions CSV (8_predictions.csv)
+  9. This Summary (0_summary_report.txt)
+

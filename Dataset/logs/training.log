@@ -1,0 +1,260 @@
+2026-01-04 10:20:03,985 - INFO - ======================================================================
+2026-01-04 10:20:03,985 - INFO - FAIRFACE CNN TRAINING - MEMORY EFFICIENT VERSION
+2026-01-04 10:20:03,985 - INFO - ======================================================================
+2026-01-04 10:20:03,985 - INFO - TensorFlow version: 2.10.1
+2026-01-04 10:20:03,989 - INFO - Python version: 3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]
+2026-01-04 10:20:03,989 - INFO - ======================================================================
+2026-01-04 10:20:03,989 - INFO - ============================================================
+2026-01-04 10:20:03,989 - INFO - GPU SETUP
+2026-01-04 10:20:03,989 - INFO - ============================================================
+2026-01-04 10:20:05,109 - INFO - [OK] Found 1 GPU(s)
+2026-01-04 10:20:05,109 - INFO -    GPU 0: /physical_device:GPU:0
+2026-01-04 10:20:05,109 - INFO - [OK] GPU memory growth enabled
+2026-01-04 10:20:05,109 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-04 10:20:05,109 - INFO - [OK] Mixed precision enabled
+2026-01-04 10:20:05,109 - INFO - ============================================================
+2026-01-04 10:20:05,109 - INFO - 
+[OK] GPUs available: 1
+2026-01-04 10:20:05,109 - INFO - 
+[OK] Using balanced dataset
+2026-01-04 10:20:05,109 - INFO - ============================================================
+2026-01-04 10:20:05,109 - INFO - PREPARING DATASETS
+2026-01-04 10:20:05,109 - INFO - ============================================================
+2026-01-04 10:20:05,109 - INFO - Loading CSV: C:\Users\iqbal\FairFace\Dataset\balancing.csv
+2026-01-04 10:20:05,193 - INFO - [OK] Loaded 51,020 samples
+2026-01-04 10:20:05,193 - INFO - 
+[INFO] Splitting data...
+2026-01-04 10:20:05,436 - INFO - [OK] Train set: 33,163 samples
+2026-01-04 10:20:05,436 - INFO - [OK] Val set: 7,653 samples
+2026-01-04 10:20:05,436 - INFO - [OK] Test set: 10,204 samples
+2026-01-04 10:20:05,436 - INFO - 
+[INFO] Creating tf.data pipelines...
+2026-01-04 10:20:08,215 - INFO - [OK] Steps per epoch: 1036
+2026-01-04 10:20:08,217 - INFO - [OK] Validation steps: 239
+2026-01-04 10:20:08,217 - INFO - [OK] Test steps: 318
+2026-01-04 10:20:08,217 - INFO - ============================================================
+2026-01-04 10:20:08,225 - INFO - 
+======================================================================
+2026-01-04 10:20:08,225 - INFO - CREATING MODEL
+2026-01-04 10:20:08,225 - INFO - ======================================================================
+2026-01-04 10:20:08,230 - INFO - ============================================================
+2026-01-04 10:20:08,230 - INFO - CREATING FAIRFACE CNN MODEL
+2026-01-04 10:20:08,230 - INFO - ============================================================
+2026-01-04 10:20:08,230 - INFO - Building custom CNN architecture...
+2026-01-04 10:20:08,874 - INFO - Model built successfully
+2026-01-04 10:20:08,896 - INFO - Model compiled with adam optimizer
+2026-01-04 10:20:08,896 - INFO - Learning rate: 0.0001
+2026-01-04 10:20:08,896 - INFO - 
+Model Summary:
+2026-01-04 10:20:08,908 - INFO - 
+Total parameters: 2,005,330
+2026-01-04 10:20:08,908 - INFO - ============================================================
+2026-01-04 10:20:08,908 - INFO - MODEL CREATION COMPLETE
+2026-01-04 10:20:08,908 - INFO - ============================================================
+2026-01-04 10:20:08,908 - INFO - ============================================================
+2026-01-04 10:20:08,908 - INFO - CREATING CALLBACKS
+2026-01-04 10:20:08,908 - INFO - ============================================================
+2026-01-04 10:20:08,908 - INFO - [OK] ModelCheckpoint: C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized_checkpoint.h5
+2026-01-04 10:20:08,908 - INFO - [OK] ReduceLROnPlateau
+2026-01-04 10:20:08,908 - INFO - [OK] TensorBoard: C:\Users\iqbal\FairFace\Dataset\logs\tensorboard_20260104-102008
+2026-01-04 10:20:08,908 - INFO - [OK] CSVLogger: C:\Users\iqbal\FairFace\Dataset\logs\training_log_20260104-102008.csv
+2026-01-04 10:20:08,912 - INFO - ============================================================
+2026-01-04 10:20:08,912 - INFO - 
+======================================================================
+2026-01-04 10:20:08,912 - INFO - STARTING TRAINING
+2026-01-04 10:20:08,912 - INFO - ======================================================================
+2026-01-04 10:20:08,912 - INFO - Epochs: 100
+2026-01-04 10:20:08,912 - INFO - Batch size: 32
+2026-01-04 10:20:08,912 - INFO - Steps per epoch: 1036
+2026-01-04 10:20:08,912 - INFO - ======================================================================
+2026-01-04 12:24:05,211 - INFO - 
+======================================================================
+2026-01-04 12:24:05,211 - INFO - [OK] TRAINING COMPLETE
+2026-01-04 12:24:05,211 - INFO - ======================================================================
+2026-01-04 12:24:05,211 - INFO - Total time: 2.07 hours
+2026-01-04 12:24:05,211 - INFO - Avg per epoch: 1.24 min
+2026-01-04 12:24:05,211 - INFO - ======================================================================
+2026-01-04 12:24:05,211 - INFO - 
+[INFO] Saving final model...
+2026-01-04 12:24:05,293 - INFO - [OK] Model saved: C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-04 12:24:07,485 - WARNING - Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 5). These functions will not be directly callable after loading.
+2026-01-04 12:24:08,368 - INFO - Assets written to: C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized_savedmodel\assets
+2026-01-04 12:24:08,520 - INFO - [OK] SavedModel: C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized_savedmodel
+2026-01-04 12:24:08,520 - INFO - 
+[STATS] Best Validation Metrics:
+2026-01-04 12:24:08,520 - INFO -   Loss: 2.6442
+2026-01-04 12:24:08,520 - INFO -   Race Acc: 63.49%
+2026-01-04 12:24:08,520 - INFO -   Gender Acc: 91.43%
+2026-01-04 12:24:08,524 - INFO -   Age Acc: 53.90%
+2026-01-04 12:24:08,524 - INFO - 
+======================================================================
+2026-01-04 12:24:08,524 - INFO - [OK] TRAINING PIPELINE COMPLETE!
+2026-01-04 12:24:08,524 - INFO - ======================================================================
+2026-01-04 12:24:08,524 - INFO - 
+[NEXT STEPS]:
+2026-01-04 12:24:08,524 - INFO -   1. python evaluate.py
+2026-01-04 12:24:08,524 - INFO -   2. python inference.py
+2026-01-04 12:24:08,524 - INFO - ======================================================================
+2026-01-04 12:29:10,485 - INFO - ======================================================================
+2026-01-04 12:29:10,485 - INFO - FAIRFACE CNN EVALUATION - MEMORY EFFICIENT
+2026-01-04 12:29:10,485 - INFO - ======================================================================
+2026-01-04 12:29:10,485 - INFO - 
+[INFO] Loading model: C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-04 12:29:10,571 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-04 12:29:11,561 - INFO - [OK] Model loaded
+2026-01-04 12:29:11,561 - INFO - Loading test data from: C:\Users\iqbal\FairFace\Dataset\balancing.csv
+2026-01-04 12:29:11,592 - INFO - [OK] Loaded 51,020 test samples
+2026-01-04 12:29:11,723 - ERROR - [ERROR] Evaluation failed: in user code:
+
+    File "C:\Users\iqbal\FairFace\evaluate.py", line 77, in load_and_preprocess  *
+        img = load_image(path, base_dir)
+    File "C:\Users\iqbal\FairFace\evaluate.py", line 34, in load_image  *
+        full_path = os.path.join(base_dir, image_path.replace('/', os.sep))
+
+    AttributeError: 'Tensor' object has no attribute 'replace'
+
+2026-01-04 12:48:41,666 - INFO - ======================================================================
+2026-01-04 12:48:41,666 - INFO - FAIRFACE CNN EVALUATION - MEMORY EFFICIENT
+2026-01-04 12:48:41,666 - INFO - ======================================================================
+2026-01-04 12:48:41,666 - INFO - 
+[INFO] Loading model: C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-04 12:48:42,638 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-04 12:48:44,697 - INFO - [OK] Model loaded
+2026-01-04 12:48:44,697 - INFO - Loading test data from: C:\Users\iqbal\FairFace\Dataset\balancing.csv
+2026-01-04 12:48:44,768 - INFO - [OK] Loaded 51,020 test samples
+2026-01-04 12:48:44,973 - INFO - ======================================================================
+2026-01-04 12:48:44,973 - INFO - COMPREHENSIVE EVALUATION
+2026-01-04 12:48:44,973 - INFO - ======================================================================
+2026-01-04 12:48:44,973 - INFO - ============================================================
+2026-01-04 12:48:44,973 - INFO - MODEL EVALUATION
+2026-01-04 12:48:44,976 - INFO - ============================================================
+2026-01-04 12:48:44,976 - INFO - ============================================================
+2026-01-04 12:48:44,976 - INFO - GENERATING PREDICTIONS
+2026-01-04 12:48:44,976 - INFO - ============================================================
+2026-01-04 12:48:44,976 - INFO - Predicting on 51,020 samples...
+2026-01-04 12:55:12,736 - INFO - [OK] Predictions generated
+2026-01-04 12:55:12,886 - INFO - 
+[RESULTS] Evaluation Metrics:
+
+2026-01-04 12:55:12,886 - INFO - Race Classification:
+2026-01-04 12:55:12,886 - INFO -   Accuracy:  76.15%
+2026-01-04 12:55:12,886 - INFO -   Precision: 0.7607
+2026-01-04 12:55:12,886 - INFO -   Recall:    0.7615
+2026-01-04 12:55:12,886 - INFO -   F1-Score:  0.7605
+2026-01-04 12:55:12,886 - INFO - 
+Gender Classification:
+2026-01-04 12:55:12,886 - INFO -   Accuracy:  95.34%
+2026-01-04 12:55:12,886 - INFO -   Precision: 0.9535
+2026-01-04 12:55:12,886 - INFO -   Recall:    0.9534
+2026-01-04 12:55:12,893 - INFO -   F1-Score:  0.9534
+2026-01-04 12:55:12,893 - INFO - 
+Age Classification:
+2026-01-04 12:55:12,893 - INFO -   Accuracy:  68.19%
+2026-01-04 12:55:12,893 - INFO -   Precision: 0.6828
+2026-01-04 12:55:12,893 - INFO -   Recall:    0.6819
+2026-01-04 12:55:12,893 - INFO -   F1-Score:  0.6814
+2026-01-04 12:55:12,898 - INFO - 
+[OVERALL] Average Accuracy: 79.89%
+2026-01-04 12:55:12,898 - INFO - 
+============================================================
+2026-01-04 12:55:12,898 - INFO - GENERATING CLASSIFICATION REPORTS
+2026-01-04 12:55:12,898 - INFO - ============================================================
+2026-01-04 12:55:13,394 - INFO - 
+[OK] Reports saved: C:\Users\iqbal\FairFace\Dataset\outputs\classification_reports.txt
+2026-01-04 12:55:13,394 - INFO - 
+[INFO] Generating confusion matrices...
+2026-01-04 12:55:21,109 - INFO - [OK] Confusion matrices saved: C:\Users\iqbal\FairFace\Dataset\outputs\confusion_matrices.png
+2026-01-04 12:55:21,152 - INFO - 
+[INFO] Saving predictions...
+2026-01-04 12:55:22,198 - INFO - [OK] Predictions saved: C:\Users\iqbal\FairFace\Dataset\outputs\predictions.csv
+2026-01-04 12:55:22,198 - INFO - 
+======================================================================
+2026-01-04 12:55:22,200 - INFO - [OK] EVALUATION COMPLETE
+2026-01-04 12:55:22,201 - INFO - ======================================================================
+2026-01-04 12:55:22,201 - INFO - 
+[SUMMARY]:
+2026-01-04 12:55:22,201 - INFO -   Race Accuracy:   76.15%
+2026-01-04 12:55:22,201 - INFO -   Gender Accuracy: 95.34%
+2026-01-04 12:55:22,201 - INFO -   Age Accuracy:    68.19%
+2026-01-04 12:55:22,203 - INFO -   Average:         79.89%
+2026-01-04 12:55:22,203 - INFO - 
+[OUTPUT] Results saved to: C:\Users\iqbal\FairFace\Dataset\outputs
+2026-01-04 12:55:22,203 - INFO - ======================================================================
+2026-01-04 13:38:21,755 - INFO - Loading model from C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-04 13:38:23,689 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-04 13:38:24,680 - INFO - Model loaded successfully
+2026-01-04 13:38:27,952 - INFO - 
+Prediction Results:
+2026-01-04 13:38:27,952 - INFO - Race: Middle Eastern (63.2%)
+2026-01-04 13:38:27,952 - INFO - Gender: Male (98.3%)
+2026-01-04 13:38:27,952 - INFO - Age: 50-59 (43.8%)
+2026-01-04 13:47:04,048 - INFO - Loading model from C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-04 13:47:04,112 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-04 13:47:05,066 - INFO - Model loaded successfully
+2026-01-04 13:47:07,516 - INFO - 
+Prediction Results:
+2026-01-04 13:47:07,516 - INFO - Race: East Asian (43.0%)
+2026-01-04 13:47:07,516 - INFO - Gender: Male (95.4%)
+2026-01-04 13:47:07,516 - INFO - Age: 30-39 (29.3%)
+2026-01-04 13:48:43,002 - INFO - Loading model from C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-04 13:48:43,063 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-04 13:48:43,990 - INFO - Model loaded successfully
+2026-01-04 13:48:46,437 - INFO - 
+Prediction Results:
+2026-01-04 13:48:46,437 - INFO - Race: White (69.5%)
+2026-01-04 13:48:46,437 - INFO - Gender: Female (97.9%)
+2026-01-04 13:48:46,437 - INFO - Age: 50-59 (39.3%)
+2026-01-13 14:48:26,236 - INFO - Loading model from C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-13 14:48:26,305 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-13 14:48:27,476 - INFO - Model loaded successfully
+2026-01-13 14:48:27,476 - ERROR - Please provide either --image or --directory argument
+2026-01-13 14:59:55,294 - INFO - Loading model from C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-13 14:59:55,354 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-13 14:59:56,360 - INFO - Model loaded successfully
+2026-01-13 14:59:58,730 - INFO - 
+Prediction Results:
+2026-01-13 14:59:58,735 - INFO - Race: Southeast Asian (31.0%)
+2026-01-13 14:59:58,735 - INFO - Gender: Female (55.2%)
+2026-01-13 14:59:58,735 - INFO - Age: 20-29 (17.7%)
+2026-01-13 15:02:44,624 - INFO - Loading model from C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-13 15:02:44,694 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-13 15:02:45,735 - INFO - Model loaded successfully
+2026-01-13 15:02:54,219 - INFO - Loading model from C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-13 15:02:54,288 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-13 15:02:55,373 - INFO - Model loaded successfully
+2026-01-13 15:02:58,094 - INFO - 
+Prediction Results:
+2026-01-13 15:02:58,094 - INFO - Race: Black (20.7%)
+2026-01-13 15:02:58,094 - INFO - Gender: Female (56.5%)
+2026-01-13 15:02:58,094 - INFO - Age: 30-39 (19.4%)
+2026-01-14 10:47:28,839 - INFO - Loading model from C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-14 10:47:36,038 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-14 10:47:38,817 - INFO - Model loaded successfully
+2026-01-14 10:49:47,921 - INFO - Loading model from C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-14 10:49:48,832 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-14 10:49:50,724 - INFO - Model loaded successfully
+2026-01-14 19:05:09,280 - INFO - Loading model from C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-14 19:05:13,293 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-14 19:05:15,636 - INFO - Model loaded successfully
+2026-01-14 19:06:18,252 - INFO - Loading model from C:\Users\iqbal\FairFace\Dataset\models\fairface_cnn_optimized.h5
+2026-01-14 19:06:19,133 - INFO - Mixed precision compatibility check (mixed_float16): OK
+Your GPU will likely run quickly with dtype policy mixed_float16 as it has compute capability of at least 7.0. Your GPU: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6
+2026-01-14 19:06:20,803 - INFO - Model loaded successfully
+2026-01-14 19:06:30,515 - INFO - 
+Prediction Results:
+2026-01-14 19:06:30,515 - INFO - Race: Black (20.7%)
+2026-01-14 19:06:30,515 - INFO - Gender: Female (56.5%)
+2026-01-14 19:06:30,515 - INFO - Age: 30-39 (19.4%)
